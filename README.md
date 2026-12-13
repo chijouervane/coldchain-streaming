@@ -52,8 +52,8 @@ Cas déterministe, retard et rejeu avec Silver contrôlé (`fixture_silver.py`, 
 
 ```bash
 docker compose stop lab                       # libère le port 4040
-cp -r projet_etudiant projet_etudiant_j3
-cd projet_etudiant_j3 && rm -rf output checkpoints metrics
+cp -r coldchain-streaming coldchain-streaming_j3
+cd coldchain-streaming_j3 && rm -rf output checkpoints metrics
 docker compose -p coldchain-j3-fixture up -d --build
 docker compose -p coldchain-j3-fixture exec lab python fixture_silver.py initial
 docker compose -p coldchain-j3-fixture exec lab python pipeline.py --stage goldplus     # laisser tourner, Ctrl+C à la fin
