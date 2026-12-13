@@ -1,0 +1,10 @@
+output/
+checkpoints/
+metrics/
+__pycache__/
+reports/
+bench_*.json
+fixture_*/
+bronze_j1.json
+captures/
+journal/

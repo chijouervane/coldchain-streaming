@@ -1,0 +1,16 @@
+phase,site_id,seconds_after_T,temp_c,door_open
+initial,S01,3,7,
+initial,S01,8,2,
+initial,S01,10,,true
+initial,S01,14,,false
+initial,S01,20,5,
+initial,S01,25,7,
+initial,S01,27,,true
+initial,S01,40,2,
+initial,S01,45,,false
+initial,S02,5,,true
+initial,S02,19,,false
+advance,S03,100,3,
+advance,S03,140,3,
+late,S01,8,9,
+flush,S03,180,3,
